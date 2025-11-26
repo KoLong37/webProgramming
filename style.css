@@ -5,9 +5,15 @@ body {
 }
 
 header {
-  background-color: #1e1e2f;
-  padding: 1rem 2rem;
-}
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 64px;
+      z-index: 999;
+      background: rgba(2,6,23,0.45); /* 반투명 오버레이로 배경과 구분 */
+      backdrop-filter: blur(6px);
+    }
 
 nav {
   display: flex;
@@ -135,3 +141,4 @@ body {
       margin-top: 8px;
       font-weight: bold;
     }
+      
