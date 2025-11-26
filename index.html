@@ -4,6 +4,29 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>채유빈의 TMI 사이트</title>
+  <style>
+    /* 배경 */
+    body {
+      background:
+        linear-gradient(rgba(2,6,23,0.45), rgba(2,6,23,0.45)),
+        url("./image/wallpaper_main.png") center 10%/cover no-repeat;
+    }
+   
+    /* 본문 카드 스타일 */
+    main {
+      position: relative;
+      z-index:1;
+      max-width:900px;
+      margin:20vh auto;
+      background: rgba(255,255,255,0.06);
+      padding:32px;
+      border-radius:12px;
+      box-shadow: 0 12px 30px rgba(2,6,23,0.6);
+      backdrop-filter: blur(6px);
+    }
+
+    header, nav { position: relative; z-index:2; }
+  </style>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -19,7 +42,18 @@
     </nav>
   </header>
 
+  
   <main>
+    <style>
+      h1 {
+        color:greenyellow;
+      }
+      .hero {
+        text-align: center;
+        color: white;
+      }
+      
+    </style>
     <section class="hero">
       <h1>안녕하세요! 👋</h1>
       <p>채유빈의 TMI 사이트입니다.</p>
