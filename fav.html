@@ -4,6 +4,53 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>채유빈의 좋아하는 것들</title>
+  <style>
+    /* 배경: 어두운 그라데이션 */
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #0a0a1a 0%, #1a0a2e 50%, #0f1a3a 100%);
+      background-attachment: fixed;
+      overflow-x: hidden;
+    }
+
+    /* 떠다니는 입자 생성 */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image: 
+        radial-gradient(2px 2px at 20px 30px, #eee, rgba(0,0,0,0)),
+        radial-gradient(2px 2px at 60px 70px, #fff, rgba(0,0,0,0)),
+        radial-gradient(1px 1px at 50px 50px, #ddd, rgba(0,0,0,0)),
+        radial-gradient(1px 1px at 130px 80px, #fff, rgba(0,0,0,0)),
+        radial-gradient(2px 2px at 90px 10px, #eee, rgba(0,0,0,0));
+      background-repeat: repeat;
+      background-size: 200px 200px;
+      animation: float 20s infinite linear;
+      z-index: 0;
+    }
+
+    /* 떠다니는 애니메이션 */
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      100% { transform: translateY(-200px); }
+    }
+
+    @keyframes floatMusic {
+      0%, 100% { transform: translateY(0) translateX(0); opacity: 0.3; }
+      50% { transform: translateY(300px) translateX(50px); opacity: 0.1; }
+    }
+
+    .tab-container {
+      position: relative;
+      z-index: 1;
+    }
+
+    header, nav { position: relative; z-index: 2; }
+  </style>
+  <script defer src="script.js"></script>
   <link rel="stylesheet" href="style.css" />
 </head>
 
@@ -35,6 +82,12 @@
         <div class="title">Kai - Cupied</div>
       </div>
       <div class="music-item">
+        <a href="https://youtu.be/vcw5THyM7Jo?si=sQe4mELNWEHBL6Uc" target="_blank">
+          <img src="./image/TUYU_Endpoint.webp" alt="노래 커버">
+        </a>
+        <div class="title">TUYU - If there was an Endpoint.</div> 
+      </div>
+      <div class="music-item">
         <a href="https://youtu.be/jaSJ4t2ITW8?si=7BSkYaA4dz4vvjPX" target="_blank">
           <img src="./image/Nakiso_Bakenohana.webp" alt="노래 커버" width="200px" height="100px">
         </a>
@@ -44,7 +97,7 @@
         <a href="https://youtu.be/pifz9JH1Re8?si=Z5wi6e1MYP7GtRlT" target="_blank">
           <img src="./image/QWER_Dear.jpg" alt="노래 커버">
         </a>
-        <div class="title">QWER - 눈물참기</div> <!-- 진짜로 중간고사때매 눈물 참고 있어요-->
+        <div class="title">QWER - 눈물참기</div>
       </div>
       <div class="music-item">
         <a href="https://youtu.be/yomKWG44odg?si=_31TEpCEoWMTM8Iu" target="_blank">
@@ -65,16 +118,10 @@
         <div class="title">음율 - 절망 속에서 춤을 추어라</div>
       </div>
       <div class="music-item">
-        <a href="https://youtu.be/4jWzGkRsHw8?si=pJf0Oc4O0vBhpdWM" target="_blank">
-          <img src="./image/Akari.jpg" alt="노래 커버">
+        <a href="https://youtu.be/diDsFjpV8yw?si=sAEIukvF3Kjb8Mzj" target="_blank">
+          <img src="./image/Show_out.webp" alt="노래 커버">
         </a>
-        <div class="title">Soushi Sakiyama - Akari</div>
-      </div>
-      <div class="music-item">
-        <a href="https://youtu.be/DjGxGMxvg4M?si=wohjqzAYtH8e1lQ2" target="_blank">
-          <img src="./image/Needy_Cubibibism.webp" alt="노래 커버">
-        </a>
-        <div class="title">쵸텐짱 - Cubibibibism</div>
+        <div class="title">Leo/need - Show Out</div>
       </div>
       <div class="music-item">
         <a href="https://youtu.be/2AD1jTs516E?si=n9fxLslV-yIVPlMR" target="_blank">
@@ -91,7 +138,7 @@
     </div>
 
     <div id="car" class="content">
-      <h2>🚗 드림카는 역시 수동이죠</h2>
+      <h2>🚗 드림카는 역시 수동이죠 (하지만 수동 아닌것도 있음)</h2>
       <div class="car-item">
         <img src="./image/Poter.webp" alt="드림카">
         <div class="title">Porter 2 Manual</div>
@@ -102,7 +149,7 @@
       </div>
       <div class="car-item">
         <img src="./image/Avante_Sport.webp" alt="드림카">
-        <div class="title">AVANTE Sport Manual</div>
+        <div class="title">AVANTE AD Sport Manual</div>
       </div>
       <div class="car-item">
         <img src="./image/Genesis_Coupe.png" alt="드림카">
@@ -115,40 +162,34 @@
     </div>
 
     <div id="etc" class="content">
-      <h2>😘 내가 쓰는 귀요미들</h2> <!--더 추가 예정-->
+      <h2>😘 내가 쓰는 귀요미들</h2>
       <div class="etc-item">
-        <img src="./image/96dl.png" alt="귀요미">
+        <img src="./image/Main_PC.png" alt="귀요미">
         <div class="title" style="font-size: larger;">96이 (메인컴)
           <p1 style="font-size: small;"><br>스펙<br>Ryzen 9600X<br>32GB RAM<br>RTX3070<br>Windows 11 25H2</p1>
-        </div>
+      </div>
         <div class="etc-item">
-        <img src="./image/xoch.png" alt="귀요미">
+        <img src="./image/Sub_PC.png" alt="귀요미">
         <div class="title" style="font-size: larger;">태초 (서브컴)
           <p1 style="font-size: small;"><br>스펙<br>intel i5 12600KF<br>32GB RAM<br>GTX1060<br>Windows 11 25H2</p1>
-        </div>
+      </div>
         <div class="etc-item">
-        <img src="./image/aorehskfem.png" alt="귀요미">
+        <img src="./image/MacBook_air_M3.png" alt="귀요미">
         <div class="title" style="font-size: larger;">맥도날드 (맥북)
-          <p1 style="font-size: small;"><br>스펙<br>Apple M3<br>16GB RAM<br>Tahoe 26.0.1</p1>
+          <p1 style="font-size: small;"><br>스펙<br>Apple M3<br>16GB RAM<br>Tahoe 26.1</p1>
+      </div>
+        <div class="etc-item">
+        <img src="./image/iPad_air_gen5.png" alt="귀요미">
+        <div class="title" style="font-size: larger;">코패드 (아이패드)
+          <p1 style="font-size: small;"><br>스펙<br>Apple M1<br>8GB RAM<br>iPad OS 26.1</p1>
         </div>
         <div class="etc-item">
-        <img src="./image/zhvoem.png" alt="귀요미">
-        <div class="title" style="font-size: larger;">코패드 (아이패드)
-          <p1 style="font-size: small;"><br>스펙<br>Apple M1<br>8GB RAM<br>iPad OS 26.0.1</p1>
+        <img src="./image/Avante_MD.jpg" alt="귀요미">
+        <div class="title" style="font-size: larger;">아반떼 MD (아빠차)
+          <p1 style="font-size: small;"><br>스펙<br>현대 감마(G4FD)<br>6단 자동변속기<br><br>특징: 사이드미러 고장, 네비 고장</p1>
         </div>
       </div>
     </div>
   </div>
-
-  <script>
-    function showTab(tabName) {
-      document.querySelectorAll(".tab").forEach(tab => tab.classList.remove("active"));
-      document.querySelectorAll(".content").forEach(content => content.classList.remove("active"));
-
-      document.querySelector(`.tab[onclick="showTab('${tabName}')"]`).classList.add("active");
-      document.getElementById(tabName).classList.add("active");
-    }
-  </script>
-
 </body>
 </html>
