@@ -38,6 +38,7 @@ nav {
   color: #bbb;
   text-decoration: none;
   transition: 0.2s;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
 }
 
 .nav-links a:hover,
@@ -50,10 +51,6 @@ main {
   text-align: center;
 }
 
-h1 {
-  color: #333;
-}
-
 ul {
   list-style: none;
   padding: 0;
@@ -62,6 +59,19 @@ ul {
 ul li {
   margin: 0.5rem 0;
   color: #555;
+}
+
+h1 {
+  text-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+h2 {
+  color: white;
+  text-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+p {
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
 }
 
 body {
@@ -90,12 +100,15 @@ body {
     }
 
     .tab-container {
-      max-width: 900px;
-      margin: 40px auto;
-      background: white;
-      border-radius: 12px;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-      overflow: hidden;
+      position: relative;
+      z-index:1;
+      max-width:900px;
+      margin:20vh auto;
+      background: rgba(255,255,255,0.12);
+      padding:32px;
+      border-radius:12px;
+      box-shadow: 0 12px 30px rgba(2,6,23,0.6);
+      backdrop-filter: blur(6px);
     }
 
     .tabs {
@@ -126,19 +139,31 @@ body {
       display: block;
     }
 
-    .music-item, .car-item, .etc-item {
+    .music-item, .car-item{
       display: inline-block;
       margin: 10px;
       text-align: center;
     }
 
+
+    .etc-item {
+      display: inline-block;
+      margin: 10px;
+      text-align: center;
+      flex: 0 1 calc(25% - 20px);
+      min-width: 180px;
+    }
+
     .music-item img, .car-item img, .etc-item img {
       width: 150px;
       border-radius: 8px;
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
     }
 
     .title {
+      color: #e8e8e8;
       margin-top: 8px;
       font-weight: bold;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
     }
       
