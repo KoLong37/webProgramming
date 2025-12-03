@@ -1,20 +1,13 @@
-//나중에 고치죠 여긴 맞는데 html로 안불러와짐
-// const birthYear = 2006;
-// const birthMonth = 2;
-// const birthDay = 2;
-
-// function calculateAge() {
-//   const today = new Date();
-//   let age = today.getFullYear() - birthYear;
-//   const m = today.getMonth() + 1;
-//   const d = today.getDate();
-//   if (m < birthMonth || (m === birthMonth && d < birthDay)) age--;
-//   document.getElementById("age").textContent = age;
-// }
-// calculateAge();
-
 // 부드러운 스크롤 이동
 function scrollToSection(id) {
   document.getElementById(id).scrollIntoView({ behavior: "smooth" });
 }
 
+// 탭 전환 기능 (fav.html에서 사용)
+function showTab(tabName) {
+  document.querySelectorAll(".tab").forEach(tab => tab.classList.remove("active"));
+  document.querySelectorAll(".content").forEach(content => content.classList.remove("active"));
+
+  document.querySelector(`.tab[onclick="showTab('${tabName}')"]`).classList.add("active");
+  document.getElementById(tabName).classList.add("active");
+}
